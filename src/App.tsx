@@ -201,6 +201,7 @@ export default function MenuSite() {
     breakfast: [
       { name: 'Vanilla Chocolate Protein Pancakes', desc: 'Made with your chocolate protein powder, adding my love to it, with vanilla extract and almond flour' },
       { name: 'Chicken Sausages', desc: 'Chicken sausages that you love, it is high in protein and tasty' },
+      {name: 'Fresh Matcha or Coffee of your chosing from Undercurrent or Giddy Goat', desc: 'Self Explanatory'},
       // { name: 'Power Bowl', desc: 'Açaí, granola, banana, honey, coconut flakes' },
       // { name: 'Classic Breakfast', desc: 'Two eggs your way, bacon, hash browns, toast' },
     ],
